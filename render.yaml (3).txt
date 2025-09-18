@@ -1,0 +1,10 @@
+services:
+- type: web
+  name: mon-site
+  runtime: node
+  buildCommand: npm install
+  startCommand: npm run dev
+  healthCheckPath: /health
+  envVars:
+    - key: NODE_ENV
+      value: production
